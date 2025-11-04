@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Stock Market</title>
+</head>
+
+<body>
+    <p id="stock-selected"></p>
+    <div id="stock-list">
+        <label for="stocks" class="large-font">Enter Stock Symbol:</label>
+        <form name="stocks" class="input-form">
+            <input type="input" id="stock-symbol-input" class="input-text" maxlength="20" placeholder="Example: 'APPL'" required>
+            <button id="subscribe-button" class="view-button">View</button>
+        </form>
+    </div>
+    <hr>
+    <div>
+        <p>Viewing Stocks:</p>
+        <ul id="subscribed-stocks">
+
+        </ul>
+    </div>
+    <hr>
+    <main class="container">
+
+    </main>
+    <script src="./index.js" type="module"></script>
+    <script src="./displayFunctions.js" type="module"></script>
+</body>
+
+</html>

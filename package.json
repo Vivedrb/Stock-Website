@@ -1,0 +1,18 @@
+{
+  "name": "stock-website",
+  "version": "1.0.0",
+  "description": "Stock exchange website that stores data in a database",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Vived",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "finnhub": "^1.2.18",
+    "mysql2": "^3.6.5",
+    "ws": "^8.14.2"
+  }
+}
